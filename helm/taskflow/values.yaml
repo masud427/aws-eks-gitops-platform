@@ -1,8 +1,8 @@
 replicaCount: 2
 
 image:
-  repository: taskflow-api
-  tag: "v1"
+  repository: 011355653820.dkr.ecr.eu-central-1.amazonaws.com/taskflow-api
+  tag: "95bb6d8eb27e46d9a49a8b3f1b762f6312802959-53154147516-1"
   pullPolicy: IfNotPresent
 
 containerPort: 8000
