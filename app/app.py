@@ -6,7 +6,7 @@ app = Flask(__name__)
 @app.route("/")
 def home():
     return jsonify({
-        "message": "Welcome to Taskflow API",
+        "message": "Welcome to Taskflow API Version 2",
         "hostname": socket.gethostname()
     })
 
