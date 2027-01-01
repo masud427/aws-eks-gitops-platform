@@ -31,7 +31,7 @@ jobs:
             -t taskflow-api:$IMAGE_TAG ./app
 
       - name: Scan image with Trivy
-        uses: aquasecurity/trivy-action@0.33.1
+        uses: aquasecurity/trivy-action@0.36.0
         with:
           image-ref: taskflow-api:${{ env.IMAGE_TAG }}
           format: table
