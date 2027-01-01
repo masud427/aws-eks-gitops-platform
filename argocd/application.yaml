@@ -1,0 +1,23 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: taskflow
+  namespace: argocd
+spec:
+  project: default
+
+  source:
+    repoURL: https://github.com/masud427/aws-eks-gitops-platform.git
+    targetRevision: main
+    path: helm/taskflow
+
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: taskflow
+
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+      - CreateNamespace=true
